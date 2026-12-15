@@ -3,7 +3,9 @@
 # FeatureServer below as the GeoJSON resource.
 id: cml-parques-infantis
 schema: place
-enabled: false   # see evidence/cml-parques-infantis: the host answers robots.txt with 403, which gleanyard reads as "do not fetch"
+# RETIRED 2026-12-15, never collected: the host answers robots.txt with 403, which gleanyard
+# reads as "do not fetch". The owner chose OpenStreetMap instead (sources/osm-playgrounds.yaml).
+enabled: false
 delivery: json
 url: https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POIArLivre/FeatureServer/2/query?outFields=*&where=1%3D1&f=geojson
 reader:

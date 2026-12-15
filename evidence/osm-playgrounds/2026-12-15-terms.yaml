@@ -1,0 +1,27 @@
+url: https://www.openstreetmap.org/copyright
+checked_at: 2026-12-15
+publisher: OpenStreetMap contributors / OpenStreetMap Foundation
+license: ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/)
+quote: "OpenStreetMap is open data, licensed under the Open Data Commons Open Database License (ODbL) by the OpenStreetMap Foundation (OSMF). In summary: You are free to copy, distribute, transmit and adapt our data, as long as you credit OpenStreetMap and its contributors. If you alter or build upon our data, you may distribute the result only under the same license."
+credit: "Where you use OpenStreetMap data, you are required to do the following two things: Provide credit to OpenStreetMap by displaying our attribution notice. Make clear that the data is available under the Open Database License. [...] If you are distributing OSM in data form, please name and link directly to the license(s)."
+pages:
+  - url: https://www.openstreetmap.org/copyright
+    read: licence summary and credit rules, quoted above
+  - url: https://postpass.geofabrik.de/
+    read: terms of use of the free Postpass service that delivers the data
+    quote: "If you build Postpass into a website, app, or other automated process you are making, please observe the following: Use responsibly: Don't overload the server, don't multi-thread, cache results where possible. [...] Identify yourself: Provide an \"User-Agent\" header [...] No scraping of any kind: Anyone can download the full OSM data set or regional extracts for free. If we notice someone sending thousands of queries to download all buildings in a country [...] we will kick them out. [...] Requests are served on a best-effort basis; there are no guarantees [...] There is explicitly no promise that the free Postpass server will still be here tomorrow."
+  - url: https://postpass.geofabrik.de/robots.txt
+    read: "User-agent: * / Allow: /" (HTTP 200)
+reading: >
+  The data may be stored, normalised and republished with credit to "OpenStreetMap
+  contributors" and a link to the ODbL. The export is a derivative database, so it must be
+  offered under ODbL 1.0 too (share-alike); the repository says so. Delivery: one indexed
+  query a week (about 350 rows, answered in about a second) with a descriptive User-Agent is
+  within the Postpass terms for automated use; it is not bulk scraping. The service is free
+  and best effort, so it can disappear; the same query can then run against another
+  OpenStreetMap service (Overpass) as a repair with a fresh review.
+suggested_tier: open_attribution
+notes: >
+  Chosen by the owner on 2026-12-15 instead of the city register (cml-parques-infantis),
+  whose host answers robots.txt with 403. overpass-api.de was not reachable from the setup
+  environment, so the source could not be tried against it.

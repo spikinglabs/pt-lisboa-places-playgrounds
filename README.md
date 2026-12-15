@@ -1,16 +1,24 @@
 # pt-lisboa-places-playgrounds
 
-**Lisbon playgrounds.** Public playgrounds in the municipality of Lisbon, from the city's
-own register. Part of [Wayfacts](https://github.com/spikinglabs/wayfacts-catalog): open data
+**Lisbon playgrounds.** Public playgrounds in the municipality of Lisbon, from
+OpenStreetMap. Part of [Wayfacts](https://github.com/spikinglabs/wayfacts-catalog): open data
 that makes life decisions in Europe easier.
 
 - **Decision it helps with:** where to take children to play near where you are.
-- **Status:** set up, **not collecting yet**. The city's data host answers `robots.txt` with
-  HTTP 403, which gleanyard reads as "do not fetch". See
-  [`evidence/cml-parques-infantis`](evidence/cml-parques-infantis/).
-- **Source:** [Parques Infantis](https://dados.gov.pt/en/datasets/parques-infantis/), Câmara
-  Municipal de Lisboa.
-- **Licence of the data:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- **Status:** set up and tested (344 playgrounds on 2026-12-15). Collection starts when the
+  owner enables the source.
+- **Source:** [OpenStreetMap](https://www.openstreetmap.org/), `leisure=playground` inside the
+  Lisboa municipality boundary, without playgrounds mapped as private. Read once a week
+  through Geofabrik's [Postpass](https://postpass.geofabrik.de/) service.
+- **Licence of the data:** © OpenStreetMap contributors,
+  [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). This dataset is a derivative
+  database and is offered under the same licence. See
+  [openstreetmap.org/copyright](https://www.openstreetmap.org/copyright).
+- **Good to know:** about four in ten playgrounds have no name in OpenStreetMap. Every record
+  has a position and a link back to the map object (`source_ref`), where anyone can add what
+  is missing.
+- The city's own register (CC0) is set up in `sources/cml-parques-infantis.yaml` but retired:
+  its host does not allow automated fetching. See `evidence/cml-parques-infantis/`.
 
 ## How it works
 

@@ -1,0 +1,162 @@
+{
+ "postpass_properties": {
+  "generator": "Postpass API 0.2",
+  "timestamp": "2026-12-15T17:48:00Z"
+ },
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1410657,
+     38.7553343
+    ]
+   },
+   "properties": {
+    "ref": "node/5446364979",
+    "name": "Parque Infantil da Rua José Duro",
+    "operator": null,
+    "street": null,
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1434766,
+     38.7377602
+    ]
+   },
+   "properties": {
+    "ref": "node/5446365028",
+    "name": "Parque Infantil do Jardim Gomes Amorim",
+    "operator": null,
+    "street": null,
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1696848,
+     38.7418622
+    ]
+   },
+   "properties": {
+    "ref": "node/12755630521",
+    "name": "Parque Infantil de Sete Rios",
+    "operator": "Câmara Municipal de Lisboa",
+    "street": null,
+    "wheelchair": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.176193167,
+     38.76921495
+    ]
+   },
+   "properties": {
+    "ref": "relation/22274278",
+    "name": "Parque Infantil da Alameda Mahatma Gandhi",
+    "operator": "Junta de Freguesia do Lumiar",
+    "street": null,
+    "wheelchair": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1028309,
+     38.7481444
+    ]
+   },
+   "properties": {
+    "ref": "node/5446364987",
+    "name": "Parque Infantil da Rua Fernando Mauricio",
+    "operator": null,
+    "street": "Rua Fernando Maurício",
+    "wheelchair": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1269213,
+     38.7125365
+    ]
+   },
+   "properties": {
+    "ref": "node/4360243196",
+    "name": "Santo Estêvão",
+    "operator": null,
+    "street": null,
+    "wheelchair": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1776996,
+     38.7331241
+    ]
+   },
+   "properties": {
+    "ref": "node/4936666866",
+    "name": "Farol",
+    "operator": null,
+    "street": null,
+    "wheelchair": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1230476,
+     38.7222111
+    ]
+   },
+   "properties": {
+    "ref": "node/2457951994",
+    "name": null,
+    "operator": null,
+    "street": null,
+    "wheelchair": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1237406,
+     38.7278572
+    ]
+   },
+   "properties": {
+    "ref": "node/2630096120",
+    "name": null,
+    "operator": null,
+    "street": null,
+    "wheelchair": null
+   }
+  }
+ ]
+}

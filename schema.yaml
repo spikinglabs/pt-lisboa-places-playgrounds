@@ -6,9 +6,8 @@ identity: [source_ref]
 fields:
   name:
     type: string
-    required: true
     max_length: 300
-    description: Name as the source gives it, in Portuguese.
+    description: Name as the source gives it, in Portuguese. Many playgrounds have no name.
     aliases: [DESIGNACAO, name]
   kind:
     type: string
@@ -31,12 +30,16 @@ fields:
     aliases: [MORADA]
   managed_by:
     type: string
-    description: Who maintains it. JF = the parish council (Junta de Freguesia), CML = the city council (Câmara Municipal de Lisboa).
-    aliases: [GESTAO]
+    description: Who maintains it, where the source says so (OpenStreetMap operator).
+    aliases: [GESTAO, operator]
+  wheelchair:
+    type: string
+    description: Wheelchair access as mapped in OpenStreetMap (yes, limited or no). Empty means not mapped, not "no".
+    scope: {enum: ["yes", limited, "no", designated]}
   source_ref:
     type: string
     required: true
-    description: Stable id of the playground in its source (the city's GlobalID).
+    description: Id of the playground in its source, for OpenStreetMap as type/id (for example way/123). https://www.openstreetmap.org/<source_ref> opens it.
   source:
     type: string
     required: true
@@ -44,4 +47,4 @@ fields:
   source_url:
     type: url
     required: true
-    description: Where the record comes from.
+    description: Where the record comes from and its licence.

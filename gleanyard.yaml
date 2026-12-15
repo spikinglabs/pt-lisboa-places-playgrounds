@@ -7,7 +7,7 @@ export_sort: [name]
 dataherb:                 # lists this project in the Wayfacts catalog
   id: "pt-lisboa-places-playgrounds"
   name: "Lisbon playgrounds"
-  description: "Public playgrounds in the municipality of Lisbon with their location, address and who maintains them. Helps decide where to take children near where you are."
-  tags: [wayfacts, country-pt, place-lisboa, domain-places, family, children, playgrounds]
+  description: "Public playgrounds in the municipality of Lisbon with their location, from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0). Helps decide where to take children to play near where you are."
+  tags: [wayfacts, country-pt, place-lisboa, domain-places, family, children, playgrounds, openstreetmap]
   owner: "Wayfacts (spikinglabs)"
   expected_interval: P7D
