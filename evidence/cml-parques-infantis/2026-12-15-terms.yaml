@@ -1,0 +1,7 @@
+url: https://dados.gov.pt/en/datasets/parques-infantis/
+checked_at: 2026-12-15
+publisher: Município de Lisboa
+license: cc-zero (CC0 1.0), as stated in the dataset record of the national open data portal (API: https://dados.gov.pt/api/1/datasets/parques-infantis/)
+resource: GeoJSON from the city's ArcGIS FeatureServer, linked from that record
+reading: Public domain dedication; facts and the full records may be stored and republished. Attribution is given anyway.
+robots: https://services.arcgis.com/robots.txt answers HTTP 403 (checked 2026-12-15). gleanyard treats 401/403 on robots.txt as "disallow all" and refuses the fetch, so the source is set up but not enabled. The city's hub download (geodados-cml.hub.arcgis.com/api/download/v1/items/e65d5898bfb443c9b19df421d8341734/geojson?layers=2&spatialRefId=4326) redirects to the same host. Open question for the owner - RFC 9309 reads a 4xx robots.txt as "no rules"; decide whether an openly licensed source may be fetched then.

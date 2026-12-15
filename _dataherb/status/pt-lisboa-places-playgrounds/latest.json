@@ -1,0 +1,52 @@
+{
+  "spec": "dataherb.status/v1",
+  "job": {
+    "id": "pt-lisboa-places-playgrounds",
+    "name": "place",
+    "orchestrator": "manual",
+    "expected_interval": "P1D"
+  },
+  "run": {
+    "id": "2026-12-15T14:58:55Z",
+    "status": "failed",
+    "started_at": "2026-12-15T14:58:55Z",
+    "finished_at": "2026-12-15T14:58:55Z",
+    "duration_seconds": 0.282,
+    "trigger": "manual",
+    "message": "1 of 1 sources failed",
+    "error": {
+      "type": "blocked",
+      "message": "cml-parques-infantis: cml-parques-infantis: robots.txt disallows https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POIArLivre/FeatureServer/2/query?outFields=*&where=1%3D1&f=geojson"
+    }
+  },
+  "last_success": null,
+  "datasets": [
+    {
+      "id": "pt-lisboa-places-playgrounds",
+      "rows": 0
+    }
+  ],
+  "checks": [
+    {
+      "name": "cml-parques-infantis",
+      "status": "fail",
+      "value": 0,
+      "message": "failing: cml-parques-infantis: robots.txt disallows https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POIArLivre/FeatureServer/2/query?outFields=*&where=1%3D1&f=geojson"
+    }
+  ],
+  "metrics": {
+    "sources": 1,
+    "sources_failing": 1,
+    "sources_degraded": 0,
+    "records": 0,
+    "rejections": 0,
+    "pages": 0,
+    "model_calls": 0,
+    "cost_eur": 0.0
+  },
+  "producer": {
+    "name": "gleanyard",
+    "version": "0.14.0"
+  },
+  "written_at": "2026-12-15T14:58:55Z"
+}

@@ -1,0 +1,44 @@
+# Lisbon city council's playground register (Câmara Municipal de Lisboa), published on
+# dados.gov.pt as "Parques Infantis" under CC0 1.0. The data portal names the ArcGIS
+# FeatureServer below as the GeoJSON resource.
+id: cml-parques-infantis
+schema: place
+enabled: false   # see evidence/cml-parques-infantis: the host answers robots.txt with 403, which gleanyard reads as "do not fetch"
+delivery: json
+url: https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POIArLivre/FeatureServer/2/query?outFields=*&where=1%3D1&f=geojson
+reader:
+  items_path: features
+extract:
+  mode: fields
+  map:
+    name: properties.DESIGNACAO
+    address: properties.MORADA
+    managed_by: properties.GESTAO
+    lon: geometry.coordinates.0
+    lat: geometry.coordinates.1
+    source_ref: properties.GlobalID
+  defaults:
+    kind: playground
+    source: Câmara Municipal de Lisboa
+    source_url: https://dados.gov.pt/en/datasets/parques-infantis/
+fetch:
+  max_requests: 3
+expect_change_days: 400
+coverage: {country: PT, city: Lisboa, scope_type: municipality, scope_name: Lisboa, categories: [playground]}
+evidence: cml-parques-infantis
+rights:
+  review_status: approved
+  collection_basis: open_licence
+  copyright_class: public_domain_dedication
+  database_rights: waived
+  effective_tier: open
+  license_id: CC0-1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  attribution_required: false
+  attribution_text: "Câmara Municipal de Lisboa, Parques Infantis (dados.gov.pt), CC0 1.0"
+  allowed_actions:
+    private_store: true
+    normalize: true
+    redistribute_facts: true
+  public_fields: [name, kind, lat, lon, address, managed_by, source_ref, source, source_url]
+  reviewed_at: 2026-12-15
