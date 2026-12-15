@@ -39,7 +39,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install "gleanyard @ git+https://github.com/kausalflow/gleanyard@f1bb4c3d80914a6b2c92f3ce1b729ec9051e8fc4"  # kausalflow/gleanyard#53; go back to "gleanyard~=0.14.1" once it is released
+      - run: pip install "gleanyard @ git+https://github.com/kausalflow/gleanyard@ba5381d215aeaf224cc9e8fc6ed98896d1ea5ef7"  # kausalflow/gleanyard#53, merged; go back to "gleanyard~=0.14.1" once it is released
       - id: gate
         run: |
           open=$(gh pr list --label research --state open --json number --jq length)
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install "gleanyard @ git+https://github.com/kausalflow/gleanyard@f1bb4c3d80914a6b2c92f3ce1b729ec9051e8fc4"  # kausalflow/gleanyard#53; go back to "gleanyard~=0.14.1" once it is released
+      - run: pip install "gleanyard @ git+https://github.com/kausalflow/gleanyard@ba5381d215aeaf224cc9e8fc6ed98896d1ea5ef7"  # kausalflow/gleanyard#53, merged; go back to "gleanyard~=0.14.1" once it is released
       - uses: actions/download-artifact@v4
         with:
           name: research
