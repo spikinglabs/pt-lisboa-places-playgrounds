@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T14:58:55.283737Z",
+  "generated_at": "2026-12-16T15:03:52.983699Z",
   "schema_name": "place",
-  "healthy": false,
+  "healthy": true,
   "sources": [
     {
       "id": "cml-parques-infantis",
-      "enabled": true,
-      "health": "failing",
+      "enabled": false,
+      "health": "disabled",
       "checked_at": "2026-12-15T14:58:55.283737Z",
       "last_success_at": null,
       "consecutive_failures": 1,
@@ -27,6 +27,63 @@
       "error": "cml-parques-infantis: robots.txt disallows https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/POIArLivre/FeatureServer/2/query?outFields=*&where=1%3D1&f=geojson",
       "note": null,
       "terms": null,
+      "recipe": null,
+      "recipe_digest": null
+    },
+    {
+      "id": "osm-playgrounds",
+      "enabled": true,
+      "health": "ok",
+      "checked_at": "2026-12-16T15:03:52.983699Z",
+      "last_success_at": "2026-12-16T15:03:52.983699Z",
+      "consecutive_failures": 0,
+      "records": 344,
+      "previous_records": null,
+      "rejections": 0,
+      "pages": 1,
+      "model_calls": 0,
+      "cost_eur": 0.0,
+      "field_fill_rates": {
+        "address": 0.023255813953488372,
+        "kind": 1.0,
+        "lat": 1.0,
+        "lon": 1.0,
+        "managed_by": 0.03488372093023256,
+        "name": 0.5755813953488372,
+        "source": 1.0,
+        "source_ref": 1.0,
+        "source_url": 1.0,
+        "wheelchair": 0.03488372093023256
+      },
+      "warnings": [],
+      "baseline_fill_rates": {
+        "address": 0.023255813953488372,
+        "kind": 1.0,
+        "lat": 1.0,
+        "lon": 1.0,
+        "managed_by": 0.03488372093023256,
+        "name": 0.5755813953488372,
+        "source": 1.0,
+        "source_ref": 1.0,
+        "source_url": 1.0,
+        "wheelchair": 0.03488372093023256
+      },
+      "baseline_rejection_rate": 0.0,
+      "records_digest": "64d768fd17e25052a861f99bd9df8da5dc76c35084fd50c509eb26907ab4d5f7",
+      "records_changed_at": "2026-12-16T15:03:52.983699Z",
+      "error_kind": null,
+      "error": null,
+      "note": null,
+      "terms": {
+        "reviewed_on": "2026-12-15",
+        "checked_at": "2026-12-16T15:03:53.676793Z",
+        "pages": {
+          "https://postpass.geofabrik.de/robots.txt": "d88fff68b81db2e95857cc09c8928fa0142ed9c103e49ef5618e3a0c0f128688"
+        },
+        "changed": [],
+        "changed_at": null,
+        "errors": {}
+      },
       "recipe": null,
       "recipe_digest": null
     }

@@ -1,0 +1,189 @@
+{
+  "spec": "dataherb/v2",
+  "id": "pt-lisboa-places-playgrounds",
+  "name": "Lisbon playgrounds",
+  "description": "Public playgrounds in the municipality of Lisbon with their location, from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0). Helps decide where to take children to play near where you are.",
+  "tags": [
+    "wayfacts",
+    "country-pt",
+    "place-lisboa",
+    "domain-places",
+    "family",
+    "children",
+    "playgrounds",
+    "openstreetmap"
+  ],
+  "owner": "Wayfacts (spikinglabs)",
+  "license": "ODbL-1.0",
+  "classification": "public",
+  "update_frequency": "P7D",
+  "status_job": "pt-lisboa-places-playgrounds",
+  "source": "git",
+  "uri": "https://github.com/spikinglabs/pt-lisboa-places-playgrounds",
+  "datapackage": {
+    "resources": [
+      {
+        "name": "records",
+        "path": "exports/records.jsonl",
+        "format": "ndjson",
+        "mediatype": "application/x-ndjson",
+        "rows": 344,
+        "bytes": 588898,
+        "schema": {
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "description": "Stable record id."
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "description": "Name as the source gives it, in Portuguese. Many playgrounds have no name."
+            },
+            {
+              "name": "kind",
+              "type": "string",
+              "description": "Place type. Always playground in this dataset."
+            },
+            {
+              "name": "lat",
+              "type": "number",
+              "description": "Latitude, WGS84."
+            },
+            {
+              "name": "lon",
+              "type": "number",
+              "description": "Longitude, WGS84."
+            },
+            {
+              "name": "address",
+              "type": "string",
+              "description": "Street or square, as the source gives it."
+            },
+            {
+              "name": "managed_by",
+              "type": "string",
+              "description": "Who maintains it, where the source says so (OpenStreetMap operator)."
+            },
+            {
+              "name": "wheelchair",
+              "type": "string",
+              "description": "Wheelchair access as mapped in OpenStreetMap (yes, limited or no). Empty means not mapped, not \"no\"."
+            },
+            {
+              "name": "source_ref",
+              "type": "string",
+              "description": "Id of the playground in its source, for OpenStreetMap as type/id (for example way/123). https://www.openstreetmap.org/<source_ref> opens it."
+            },
+            {
+              "name": "source",
+              "type": "string",
+              "description": "Publisher of the record."
+            },
+            {
+              "name": "source_url",
+              "type": "string",
+              "description": "Where the record comes from and its licence."
+            },
+            {
+              "name": "_source",
+              "type": "object",
+              "description": "Provenance: source_id, url, retrieved_at, mode, attribution."
+            }
+          ],
+          "primaryKey": "id"
+        }
+      },
+      {
+        "name": "records-csv",
+        "path": "exports/records.csv",
+        "format": "csv",
+        "mediatype": "text/csv",
+        "encoding": "utf-8",
+        "rows": 344,
+        "schema": {
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "description": "Stable record id."
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "description": "Name as the source gives it, in Portuguese. Many playgrounds have no name."
+            },
+            {
+              "name": "kind",
+              "type": "string",
+              "description": "Place type. Always playground in this dataset."
+            },
+            {
+              "name": "lat",
+              "type": "number",
+              "description": "Latitude, WGS84."
+            },
+            {
+              "name": "lon",
+              "type": "number",
+              "description": "Longitude, WGS84."
+            },
+            {
+              "name": "address",
+              "type": "string",
+              "description": "Street or square, as the source gives it."
+            },
+            {
+              "name": "managed_by",
+              "type": "string",
+              "description": "Who maintains it, where the source says so (OpenStreetMap operator)."
+            },
+            {
+              "name": "wheelchair",
+              "type": "string",
+              "description": "Wheelchair access as mapped in OpenStreetMap (yes, limited or no). Empty means not mapped, not \"no\"."
+            },
+            {
+              "name": "source_ref",
+              "type": "string",
+              "description": "Id of the playground in its source, for OpenStreetMap as type/id (for example way/123). https://www.openstreetmap.org/<source_ref> opens it."
+            },
+            {
+              "name": "source",
+              "type": "string",
+              "description": "Publisher of the record."
+            },
+            {
+              "name": "source_url",
+              "type": "string",
+              "description": "Where the record comes from and its licence."
+            },
+            {
+              "name": "_source",
+              "type": "string",
+              "description": "Id of the row's source."
+            },
+            {
+              "name": "_source_url",
+              "type": "string",
+              "description": "Page the row was read from."
+            },
+            {
+              "name": "_attribution",
+              "type": "string",
+              "description": "Required attribution."
+            },
+            {
+              "name": "_license",
+              "type": "string",
+              "description": "Licence of the source."
+            }
+          ],
+          "primaryKey": "id"
+        },
+        "bytes": 471200
+      }
+    ]
+  }
+}
