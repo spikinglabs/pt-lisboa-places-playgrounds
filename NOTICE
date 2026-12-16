@@ -1,3 +1,6 @@
 This repository's setup procedure may use crawl4ai (https://github.com/unclecode/crawl4ai,
 Apache-2.0, (c) UncleCode) to draft CSS selector mappings. It is a setup-time tool only and is
 not part of scheduled collection.
+
+Playground data: © OpenStreetMap contributors, Open Database License (ODbL) 1.0,
+https://www.openstreetmap.org/copyright. The exported database is offered under ODbL 1.0.

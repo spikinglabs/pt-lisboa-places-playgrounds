@@ -1,0 +1,61 @@
+# Public playgrounds in the municipality of Lisbon from OpenStreetMap (ODbL), read through
+# Geofabrik's free Postpass service (PostGIS over OSM). One request per weekly run.
+#
+# The `data` parameter of the url is this SQL, percent-encoded:
+#
+#   SELECT CASE p.osm_type WHEN 'N' THEN 'node' WHEN 'W' THEN 'way' ELSE 'relation' END || '/' || p.osm_id AS ref,
+#   p.tags->>'name' AS name, p.tags->>'operator' AS operator, p.tags->>'addr:street' AS street,
+#   p.tags->>'wheelchair' AS wheelchair, ST_PointOnSurface(p.geom) AS geom
+#   FROM postpass_pointpolygon p, postpass_polygon a
+#   WHERE a.tags->>'boundary'='administrative' AND a.tags->>'admin_level'='7' AND a.tags->>'name'='Lisboa'
+#   AND a.geom && ST_MakeEnvelope(-9.24,38.68,-9.08,38.80,4326)
+#   AND p.tags->>'leisure'='playground'
+#   AND COALESCE(p.tags->>'access','yes') NOT IN ('private','no','customers','restricted')
+#   AND p.geom && a.geom AND ST_Intersects(p.geom, a.geom)
+#   ORDER BY p.osm_type, p.osm_id
+#
+# It keeps leisure=playground inside the Lisboa municipality boundary (admin_level 7) and
+# drops playgrounds tagged access=private, no, customers or restricted.
+id: osm-playgrounds
+schema: place
+enabled: true
+delivery: json
+url: https://postpass.geofabrik.de/api/interpreter?data=SELECT%20CASE%20p.osm_type%20WHEN%20%27N%27%20THEN%20%27node%27%20WHEN%20%27W%27%20THEN%20%27way%27%20ELSE%20%27relation%27%20END%20%7C%7C%20%27%2F%27%20%7C%7C%20p.osm_id%20AS%20ref%2C%20p.tags-%3E%3E%27name%27%20AS%20name%2C%20p.tags-%3E%3E%27operator%27%20AS%20operator%2C%20p.tags-%3E%3E%27addr%3Astreet%27%20AS%20street%2C%20p.tags-%3E%3E%27wheelchair%27%20AS%20wheelchair%2C%20ST_PointOnSurface%28p.geom%29%20AS%20geom%20FROM%20postpass_pointpolygon%20p%2C%20postpass_polygon%20a%20WHERE%20a.tags-%3E%3E%27boundary%27%3D%27administrative%27%20AND%20a.tags-%3E%3E%27admin_level%27%3D%277%27%20AND%20a.tags-%3E%3E%27name%27%3D%27Lisboa%27%20AND%20a.geom%20%26%26%20ST_MakeEnvelope%28-9.24%2C38.68%2C-9.08%2C38.80%2C4326%29%20AND%20p.tags-%3E%3E%27leisure%27%3D%27playground%27%20AND%20COALESCE%28p.tags-%3E%3E%27access%27%2C%27yes%27%29%20NOT%20IN%20%28%27private%27%2C%27no%27%2C%27customers%27%2C%27restricted%27%29%20AND%20p.geom%20%26%26%20a.geom%20AND%20ST_Intersects%28p.geom%2C%20a.geom%29%20ORDER%20BY%20p.osm_type%2C%20p.osm_id
+homepage: https://www.openstreetmap.org/
+reader:
+  items_path: features
+extract:
+  mode: fields
+  map:
+    name: properties.name
+    address: properties.street
+    managed_by: properties.operator
+    wheelchair: properties.wheelchair
+    lon: geometry.coordinates.0
+    lat: geometry.coordinates.1
+    source_ref: properties.ref
+  defaults:
+    kind: playground
+    source: OpenStreetMap contributors
+    source_url: https://www.openstreetmap.org/copyright
+fetch:
+  max_requests: 2
+expect_change_days: 120
+coverage: {country: PT, city: Lisboa, scope_type: municipality, scope_name: Lisboa, categories: [playground]}
+rights:
+  review_status: approved
+  collection_basis: open_licence
+  copyright_class: open_licence
+  database_rights: licensed
+  effective_tier: open_attribution
+  license_id: ODbL-1.0
+  license_url: https://opendatacommons.org/licenses/odbl/1-0/
+  attribution_required: true
+  attribution_text: "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
+  allowed_actions:
+    private_store: true
+    normalize: true
+    redistribute_facts: true
+  public_fields: [name, kind, lat, lon, address, managed_by, wheelchair, source_ref, source, source_url]
+  reviewed_at: 2026-12-16
+  notes: "Share-alike: the exported database is a derivative database of OpenStreetMap and is offered under ODbL 1.0."

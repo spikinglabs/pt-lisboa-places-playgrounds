@@ -1,0 +1,89 @@
+{
+  "records": {
+    "rec_0f08fc573f803e2af59f": {
+      "kind": "playground",
+      "lat": 38.7418622,
+      "lon": -9.1696848,
+      "managed_by": "Câmara Municipal de Lisboa",
+      "name": "Parque Infantil de Sete Rios",
+      "source": "OpenStreetMap contributors",
+      "source_ref": "node/12755630521",
+      "source_url": "https://www.openstreetmap.org/copyright"
+    },
+    "rec_34122c1e4c2e4da0531a": {
+      "kind": "playground",
+      "lat": 38.76921495,
+      "lon": -9.176193167,
+      "managed_by": "Junta de Freguesia do Lumiar",
+      "name": "Parque Infantil da Alameda Mahatma Gandhi",
+      "source": "OpenStreetMap contributors",
+      "source_ref": "relation/22274278",
+      "source_url": "https://www.openstreetmap.org/copyright"
+    },
+    "rec_4b2749abf72ef531e903": {
+      "kind": "playground",
+      "lat": 38.7278572,
+      "lon": -9.1237406,
+      "source": "OpenStreetMap contributors",
+      "source_ref": "node/2630096120",
+      "source_url": "https://www.openstreetmap.org/copyright"
+    },
+    "rec_8829bd94cd53c8be9d7e": {
+      "kind": "playground",
+      "lat": 38.7331241,
+      "lon": -9.1776996,
+      "name": "Farol",
+      "source": "OpenStreetMap contributors",
+      "source_ref": "node/4936666866",
+      "source_url": "https://www.openstreetmap.org/copyright"
+    },
+    "rec_990eef48b492c04e34d8": {
+      "kind": "playground",
+      "lat": 38.7377602,
+      "lon": -9.1434766,
+      "name": "Parque Infantil do Jardim Gomes Amorim",
+      "source": "OpenStreetMap contributors",
+      "source_ref": "node/5446365028",
+      "source_url": "https://www.openstreetmap.org/copyright",
+      "wheelchair": "yes"
+    },
+    "rec_c0e6623be56a381cff27": {
+      "kind": "playground",
+      "lat": 38.7222111,
+      "lon": -9.1230476,
+      "source": "OpenStreetMap contributors",
+      "source_ref": "node/2457951994",
+      "source_url": "https://www.openstreetmap.org/copyright"
+    },
+    "rec_c974eb9a63d8d7cfd17f": {
+      "kind": "playground",
+      "lat": 38.7125365,
+      "lon": -9.1269213,
+      "name": "Santo Estêvão",
+      "source": "OpenStreetMap contributors",
+      "source_ref": "node/4360243196",
+      "source_url": "https://www.openstreetmap.org/copyright"
+    },
+    "rec_cc46629589b256faf75d": {
+      "address": "Rua Fernando Maurício",
+      "kind": "playground",
+      "lat": 38.7481444,
+      "lon": -9.1028309,
+      "name": "Parque Infantil da Rua Fernando Mauricio",
+      "source": "OpenStreetMap contributors",
+      "source_ref": "node/5446364987",
+      "source_url": "https://www.openstreetmap.org/copyright"
+    },
+    "rec_e5bb9a258ddf258c1e95": {
+      "kind": "playground",
+      "lat": 38.7553343,
+      "lon": -9.1410657,
+      "name": "Parque Infantil da Rua José Duro",
+      "source": "OpenStreetMap contributors",
+      "source_ref": "node/5446364979",
+      "source_url": "https://www.openstreetmap.org/copyright",
+      "wheelchair": "yes"
+    }
+  },
+  "today": "2026-12-15"
+}
