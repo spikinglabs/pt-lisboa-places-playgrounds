@@ -1,8 +1,7 @@
 name: collect
 on:
-  # Turn the weekly schedule on when the source is enabled:
-  # schedule:
-  #   - cron: "17 5 * * 1"
+  schedule:
+    - cron: "17 5 * * 1"   # Mondays 05:17 UTC
   workflow_dispatch:
 permissions:
   contents: write

@@ -5,8 +5,7 @@ OpenStreetMap. Part of [Wayfacts](https://github.com/spikinglabs/wayfacts-catalo
 that makes life decisions in Europe easier.
 
 - **Decision it helps with:** where to take children to play near where you are.
-- **Status:** set up and tested (344 playgrounds on 2026-12-15). Collection starts when the
-  owner enables the source.
+- **Status:** collected weekly, on Mondays (344 playgrounds on 2026-12-15).
 - **Source:** [OpenStreetMap](https://www.openstreetmap.org/), `leisure=playground` inside the
   Lisboa municipality boundary, without playgrounds mapped as private. Read once a week
   through Geofabrik's [Postpass](https://postpass.geofabrik.de/) service.
